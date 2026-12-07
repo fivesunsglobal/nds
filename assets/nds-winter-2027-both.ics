@@ -1,0 +1,125 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//New Democracy Studio//Democracy+AI Accelerator//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:nds-accelerator-jan27-tuesday-1@newdemocracystud.io
+DTSTAMP:20261204T232400Z
+DTSTART:20270119T180000Z
+DTEND:20270119T200000Z
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+SUMMARY:HOLD: Democracy+AI Accelerator (Tuesday 1/5)
+DESCRIPTION:Tentative only. Only one weekly schedule will run. This file
+  does not update automatically. Remove the unused holds after NDS confirms
+  the cohort schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:nds-accelerator-jan27-tuesday-2@newdemocracystud.io
+DTSTAMP:20261204T232400Z
+DTSTART:20270126T180000Z
+DTEND:20270126T200000Z
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+SUMMARY:HOLD: Democracy+AI Accelerator (Tuesday 2/5)
+DESCRIPTION:Tentative only. Only one weekly schedule will run. This file
+  does not update automatically. Remove the unused holds after NDS confirms
+  the cohort schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:nds-accelerator-jan27-tuesday-3@newdemocracystud.io
+DTSTAMP:20261204T232400Z
+DTSTART:20270202T180000Z
+DTEND:20270202T200000Z
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+SUMMARY:HOLD: Democracy+AI Accelerator (Tuesday 3/5)
+DESCRIPTION:Tentative only. Only one weekly schedule will run. This file
+  does not update automatically. Remove the unused holds after NDS confirms
+  the cohort schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:nds-accelerator-jan27-tuesday-4@newdemocracystud.io
+DTSTAMP:20261204T232400Z
+DTSTART:20270209T180000Z
+DTEND:20270209T200000Z
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+SUMMARY:HOLD: Democracy+AI Accelerator (Tuesday 4/5)
+DESCRIPTION:Tentative only. Only one weekly schedule will run. This file
+  does not update automatically. Remove the unused holds after NDS confirms
+  the cohort schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:nds-accelerator-jan27-tuesday-5@newdemocracystud.io
+DTSTAMP:20261204T232400Z
+DTSTART:20270216T180000Z
+DTEND:20270216T200000Z
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+SUMMARY:HOLD: Democracy+AI Accelerator (Tuesday 5/5)
+DESCRIPTION:Tentative only. Only one weekly schedule will run. This file
+  does not update automatically. Remove the unused holds after NDS confirms
+  the cohort schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:nds-accelerator-jan27-wednesday-1@newdemocracystud.io
+DTSTAMP:20261204T232400Z
+DTSTART:20270120T170000Z
+DTEND:20270120T190000Z
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+SUMMARY:HOLD: Democracy+AI Accelerator (Wednesday 1/5)
+DESCRIPTION:Tentative only. Only one weekly schedule will run. This file
+  does not update automatically. Remove the unused holds after NDS confirms
+  the cohort schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:nds-accelerator-jan27-wednesday-2@newdemocracystud.io
+DTSTAMP:20261204T232400Z
+DTSTART:20270127T170000Z
+DTEND:20270127T190000Z
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+SUMMARY:HOLD: Democracy+AI Accelerator (Wednesday 2/5)
+DESCRIPTION:Tentative only. Only one weekly schedule will run. This file
+  does not update automatically. Remove the unused holds after NDS confirms
+  the cohort schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:nds-accelerator-jan27-wednesday-3@newdemocracystud.io
+DTSTAMP:20261204T232400Z
+DTSTART:20270203T170000Z
+DTEND:20270203T190000Z
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+SUMMARY:HOLD: Democracy+AI Accelerator (Wednesday 3/5)
+DESCRIPTION:Tentative only. Only one weekly schedule will run. This file
+  does not update automatically. Remove the unused holds after NDS confirms
+  the cohort schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:nds-accelerator-jan27-wednesday-4@newdemocracystud.io
+DTSTAMP:20261204T232400Z
+DTSTART:20270210T170000Z
+DTEND:20270210T190000Z
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+SUMMARY:HOLD: Democracy+AI Accelerator (Wednesday 4/5)
+DESCRIPTION:Tentative only. Only one weekly schedule will run. This file
+  does not update automatically. Remove the unused holds after NDS confirms
+  the cohort schedule.
+END:VEVENT
+BEGIN:VEVENT
+UID:nds-accelerator-jan27-wednesday-5@newdemocracystud.io
+DTSTAMP:20261204T232400Z
+DTSTART:20270217T170000Z
+DTEND:20270217T190000Z
+STATUS:TENTATIVE
+TRANSP:OPAQUE
+SUMMARY:HOLD: Democracy+AI Accelerator (Wednesday 5/5)
+DESCRIPTION:Tentative only. Only one weekly schedule will run. This file
+  does not update automatically. Remove the unused holds after NDS confirms
+  the cohort schedule.
+END:VEVENT
+END:VCALENDAR
