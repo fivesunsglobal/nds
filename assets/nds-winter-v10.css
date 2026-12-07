@@ -1,0 +1,14 @@
+#main .winter-hero-grid .winter-wordmark{font-size:clamp(1.25rem,2.85vw,2.8rem);margin-bottom:.62rem;letter-spacing:-.048em}
+#main .winter-wordmark-program{display:inline;white-space:normal;text-wrap:balance}
+#main .winter-hero-grid h1{font-size:clamp(2.6rem,5.1vw,4.65rem);line-height:1.02;max-width:19ch;margin-bottom:1.03rem}
+#main .winter-hero-grid>div>p:not(.eyebrow){margin-bottom:.9rem}
+#main .winter-hero-deadline{display:block;margin:0 0 .72rem;color:#e2ebff;font-size:.84rem;line-height:1.36}
+#main .winter-hero-deadline dl{gap:.42rem 1.17rem}
+#main .winter-hero-deadline dt,#main .winter-hero-deadline time{font-weight:500;color:#e9f4ff}
+#main .winter-hero-deadline time{white-space:nowrap}
+.floating-apply[hidden]{display:none!important}
+@media(max-width:520px){
+  #main .winter-hero-grid h1{font-size:clamp(2.12rem,8.4vw,2.72rem);overflow-wrap:break-word}
+  #main .winter-hero-grid .winter-wordmark{font-size:clamp(1.08rem,4.35vw,1.45rem)}
+  #main .winter-hero-deadline{font-size:.8rem}
+}

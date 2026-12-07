@@ -1,0 +1,66 @@
+/* Shared landscape artwork: no embedded title or hover decoration. */
+.cohort-transition .cohort-transition-card,
+.cohort-transition .cohort-transition-card:hover{color:inherit;text-decoration:none;border:0}
+.cohort-transition .cohort-transition-card:hover{transform:none}
+.cohort-transition .cohort-transition-card:focus-visible{outline:3px solid #2859b4;outline-offset:5px}
+.cohort-transition .cohort-transition-card::before,.cohort-transition .cohort-transition-card::after,
+.cohort-transition .winter-promo-art::before,.cohort-transition .winter-promo-art::after{content:none}
+.cohort-transition .winter-promo-art img,.dai-page .winter-hub-art img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom;
+}
+.dai-page .dai-accelerator-feature{background:#fff}
+.dai-page .dai-accelerator-feature .accelerator-promo{border-color:#e1e9f5;box-shadow:0 16px 38px #12295919}
+.dai-page .dai-offerings .offering-grid article h3{font-size:clamp(1.2rem,2vw,1.85rem);line-height:1.13;max-width:100%;overflow-wrap:anywhere}
+
+#main .winter-hero,#main .apply-hero{
+  background-color:#0b1e42!important;
+  background-image:linear-gradient(90deg,#0b1e42 0%,#0b1e42f2 27%,#0b1e42ba 48%,#0b1e4236 72%,#0b1e4212 100%),url('nds-winter-waterfront.webp')!important;
+  background-size:cover,cover!important;
+  background-position:center,center 56%!important;
+  background-repeat:no-repeat!important;
+}
+#main .winter-hero::after{content:none}
+#main .winter-hero-grid,#main .apply-hero-inner{display:block}
+#main .winter-hero-grid>div{max-width:min(100%,670px)}
+#main .winter-hero-grid h1{max-width:20ch;text-wrap:balance}
+#main .apply-hero-inner>div{max-width:min(100%,545px)}
+#main .apply-hero-inner h1{max-width:15ch}
+#main :is(.winter-hero-grid,.apply-hero-inner)>div{text-shadow:0 1px 10px #091a3e88}
+#main .winter-hero-deadline{display:inline-block;color:#e9f3ff;background:#0b1e42df;border-left:3px solid var(--winter-cyan);padding:.65rem .8rem}
+#main .winter-hero-deadline dl{display:flex;gap:.5rem 1.45rem;flex-wrap:wrap;margin:0}
+#main .winter-hero-deadline dt{font-weight:700;color:#94fffa}
+#main .winter-hero-deadline dd{margin:0}
+#main .winter-hero-deadline small{display:block;margin-top:.25rem;font-size:.825rem}
+#main .winter-fit{background:#f0f5fc}
+#main .session-timeline .session{--session-accent:var(--winter-cyan)}
+#main .session-timeline .session:nth-child(4n+2){--session-accent:var(--winter-pink)}
+#main .session-timeline .session:nth-child(4n+3){--session-accent:var(--winter-violet)}
+#main .session-timeline .session:nth-child(4n+4){--session-accent:var(--winter-yellow)}
+#main .session-timeline .session .session-body{border-radius:0;border-left:4px solid var(--session-accent)}
+#main .session-options{display:flex;flex-wrap:wrap;gap:.38rem .5rem;margin-top:.42rem}
+#main .session-chip{border:1px solid #506989;border-bottom:2px solid var(--session-accent);border-radius:.4rem;padding:.15rem .45rem;font-size:.875rem;line-height:1.35;white-space:nowrap;background:#0e2443;color:#e6eeff}
+#main .session-chip time{font-weight:750;color:white}
+#main .session-chip-time{color:#c5d6ee}
+#main .timing-cards{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:stretch}
+#main .timing-cards article:nth-of-type(2){--card-accent:var(--winter-pink);--card-label:#8e255f}
+#main .schedule-or{align-self:center;text-align:center;font-size:clamp(1.6rem,4vw,2.7rem);font-weight:900;color:#253b67;line-height:1}
+#main .winter-close{grid-template-columns:minmax(0,.8fr) minmax(0,1.42fr);align-items:center}
+#main .winter-price-card [data-open-accelerator-terms]{font-size:.875rem}
+#main .winter-price-card .winter-fee-timezone{font-size:.9rem;margin-top:.5rem}
+#main .test-grid{align-items:stretch;grid-auto-rows:auto;gap:.82rem 1rem}
+#main .test-grid label{display:grid;grid-template-rows:1fr auto;gap:.3rem;align-items:end;min-width:0;line-height:1.3}
+#main .test-grid input{margin:0;min-height:2.7rem;min-width:0}
+#main .test-grid+label{margin-top:1.05rem}
+#main .apply-calendar{margin-top:1.02rem}
+@media (max-width:850px){
+  #main .winter-hero,#main .apply-hero{background-image:linear-gradient(90deg,#0b1e42fa 0%,#0b1e42e6 48%,#0b1e4288 100%),url('nds-winter-waterfront.webp')!important;background-position:center,right bottom!important}
+  #main .timing-cards{grid-template-columns:minmax(0,1fr);gap:.68rem}
+}
+@media(max-width:700px){
+  #main .winter-close{grid-template-columns:minmax(0,1fr)}
+  #main .winter-hero-grid h1{text-wrap:initial}
+}
+@media(max-width:500px){
+  #main .test-grid{grid-template-columns:minmax(0,1fr)}
+  #main .winter-hero,#main .apply-hero{background-image:linear-gradient(180deg,#0b1e42ed 5%,#0b1e42eb 58%,#0b1e42af 100%),url('nds-winter-waterfront.webp')!important;background-position:center,57% bottom!important}
+}

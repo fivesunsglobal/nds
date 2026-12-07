@@ -1,0 +1,59 @@
+/* The four Winter 2027 surfaces share one unlettered coastline asset. */
+.cohort-transition .cohort-transition-card{border-radius:0;isolation:isolate}
+.cohort-transition .winter-promo-art{background:#f8f1e6;border-radius:0}
+.cohort-transition .winter-promo-art img{object-position:28% 63%}
+.dai-page .dai-accelerator-feature .accelerator-promo{grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);border-radius:0}
+.dai-page .dai-accelerator-feature .accelerator-promo-copy{padding:clamp(1.15rem,2.4vw,2rem)}
+.dai-page .dai-accelerator-feature .accelerator-promo-copy .eyebrow{margin:0 0 .38rem}
+.dai-page .dai-accelerator-feature .accelerator-promo h2{font-size:clamp(1.25rem,1.82vw,1.75rem);line-height:1.16;margin:.35rem 0 .45rem;text-wrap:balance}
+.dai-page .dai-accelerator-feature .accelerator-promo-actions{margin-top:.75rem}
+.dai-page .winter-hub-art{min-height:0;background:#faf3e6}
+.dai-page .winter-hub-art::after{content:none}
+.dai-page .winter-hub-art img{object-position:24% 62%}
+#main .winter-hero,#main .apply-hero{
+  background-image:linear-gradient(270deg,#0b1e42ee 0%,#0b1e42ce 24%,#0b1e42b0 43%,#0b1e4240 61%,#0b1e4200 79%),url('nds-winter-waterfront.webp')!important;
+  background-position:center,center 62%!important;
+}
+#main .winter-hero-grid>div,#main .apply-hero-inner>div{margin-left:auto;text-align:right}
+#main .winter-hero-grid :is(h1,p),#main .apply-hero-inner :is(h1,p){margin-left:auto}
+#main .winter-hero-grid .hero-actions,#main .winter-hero-grid .winter-hero-deadline dl{justify-content:flex-end}
+#main .winter-hero-deadline{background:transparent;border:0;padding:0;text-shadow:0 1px 6px #06152b;margin-top:1rem}
+#main .winter-hero-deadline dl{gap:.5rem 1.15rem}
+#main .session-options{align-items:center}
+#main .session-or{color:#aeebff;text-underline-offset:.19em;display:inline-flex;align-items:center;min-height:24px;padding:0 .14rem;font-size:.88rem;font-weight:750}
+#main .session-or:focus-visible,#main .session-or:hover{color:#fff}
+#main .timing-dates{display:flex;flex-wrap:wrap;align-items:start;gap:.4rem .5rem;margin:0;padding:0;list-style:none}
+#main .timing-dates .session-chip{display:inline-flex;align-items:baseline}
+#main .timing-dates .session-chip time{display:inline;margin:0;padding:0;border:0;border-radius:0;background:none;font-size:inherit;color:white}
+#main .timing-dates .session-chip-time{white-space:pre}
+#main .timing-cards article:nth-of-type(2) .session-chip{border-bottom-color:var(--winter-pink)}
+#main .proof-heading{display:block;margin-bottom:clamp(1.5rem,4vw,2.65rem)}
+#main .proof-heading .lead{max-width:none;margin:.72rem 0 0}
+#main .winter-close-points{padding-left:1.2rem;margin:.9rem 0 0}
+#main .winter-close-points li+li{margin-top:.52rem}
+#main .winter-rates{gap:.3rem}
+#main .winter-rates>div{grid-template-columns:minmax(0,1fr);justify-items:start;gap:.27rem;padding:.7rem 0 .82rem}
+#main .winter-rates dt{display:flex;align-items:baseline;gap:.58rem;font-size:1.06rem;font-weight:750}
+#main .winter-rates dt strong{font-size:clamp(1.6rem,3.3vw,2.12rem);display:inline}
+#main .apply-timeline .apply-deadlines{margin:.58rem 0 0;display:grid;gap:.38rem}
+#main .apply-deadlines dt{font-weight:750;font-size:.92rem}
+#main .apply-deadlines dd{margin:0;color:#3a5473;font-size:.91rem}
+#main .skill-other{padding:.75rem 0 0}
+#main :is(.winter-price-card,.winter-interest,.fit-group,.case-study-card,.case-study-body,.tour-stage figure,.test-choice,.form-step input:not([type=checkbox]):not([type=radio]),.form-step textarea,.future-test){border-radius:0}
+@media (max-width:900px){
+  #main .winter-hero,#main .apply-hero{
+    background-image:linear-gradient(270deg,#0b1e42ed 4%,#0b1e42c9 49%,#0b1e425e 100%),url('nds-winter-waterfront.webp')!important;
+    background-position:center,center bottom!important;
+  }
+}
+@media (max-width:760px){
+  .dai-page .dai-accelerator-feature .accelerator-promo{grid-template-columns:minmax(0,1fr)}
+  .dai-page .winter-hub-art{min-height:0;aspect-ratio:2.65}
+}
+@media (max-width:520px){
+  #main .winter-hero,#main .apply-hero{
+    background-image:linear-gradient(180deg,#0b1e42ec 4%,#0b1e42d9 54%,#0b1e42bd 100%),url('nds-winter-waterfront.webp')!important;
+    background-position:center,47% bottom!important;
+  }
+}
+#main .winter-hero-grid .winter-wordmark{justify-content:flex-end}

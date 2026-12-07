@@ -1,0 +1,81 @@
+/* One palette and two card primitives, drawn from How You'll Learn and Five Live Sessions. */
+#main {
+  --winter-cyan:#53f5ef;
+  --winter-pink:#ff66c8;
+  --winter-violet:#b4a0ff;
+  --winter-yellow:#ffd34d;
+  --winter-card-ink:#182c47;
+  --winter-card-copy:#465c77;
+  --winter-card-border:#dce5f0;
+  --winter-card-paper:#f5f8fc;
+  --winter-session-blue:#152b49;
+}
+#main .nds-learning-card,#main .nds-session-card{
+  --card-accent:var(--winter-cyan);
+  --card-label:#146b75;
+  min-width:0;
+}
+#main .nds-learning-card:nth-child(4n+2),#main .nds-session-card:nth-child(4n+2){--card-accent:var(--winter-pink);--card-label:#8e255f}
+#main .nds-learning-card:nth-child(4n+3),#main .nds-session-card:nth-child(4n+3){--card-accent:var(--winter-violet);--card-label:#5d449b}
+#main .nds-learning-card:nth-child(4n+4),#main .nds-session-card:nth-child(4n+4){--card-accent:var(--winter-yellow);--card-label:#715100}
+#main .fit-more .nds-learning-card:first-child{--card-accent:var(--winter-yellow);--card-label:#715100}
+#main .fit-more .nds-learning-card:nth-child(2){--card-accent:var(--winter-cyan);--card-label:#146b75}
+#main .nds-learning-card,#main .included-section .inclusion-grid>.nds-learning-card{
+  border:1px solid var(--winter-card-border);
+  border-top:4px solid var(--card-accent);
+  border-radius:0;
+  background:var(--winter-card-paper);
+  color:var(--winter-card-ink);
+  box-shadow:none;
+}
+#main :is(.fit-tile,.approach-card,.apply-timeline .nds-learning-card),#main .included-section .inclusion-grid>.nds-learning-card{
+  padding:27px 24px 25px;
+}
+#main .nds-learning-card :is(.card-index,.case-type,.case-cta,.apply-kicker){color:var(--card-label)}
+#main .nds-learning-card :is(h2,h3),#main .included-section .inclusion-grid>.nds-learning-card h3{color:var(--winter-card-ink)}
+#main .nds-learning-card p,#main .included-section .inclusion-grid>.nds-learning-card p{color:var(--winter-card-copy)}
+#main .fit-tile .fit-number,#main .included-section .inclusion-grid>.nds-learning-card .support-icon{
+  background:var(--winter-session-blue);color:var(--card-accent);border:0;border-radius:0;
+}
+#main .fit-tile .fit-number{height:2rem;width:2rem;font-size:1rem}
+#main .fit-more .fit-bracket::after{border-color:#8a98af}
+#main .fit-best .fit-bracket::after{border-color:#247a97}
+#main .fit-research{max-width:76ch;color:#415574;font-size:.93rem;margin:1.25rem 0 0}
+#main .fit-research a{color:#164f7b;text-underline-offset:.16em}
+#main .included-section .inclusion-grid>.nds-learning-card{display:block}
+#main .included-section .inclusion-grid>.nds-learning-card h3{margin:1rem 0 .5rem;font-size:1.18rem}
+#main .timing-cards .nds-session-card,#main .timing-cards .nds-session-card:nth-child(2){
+  background:var(--winter-session-blue);border:1px solid #294361;border-left:4px solid var(--card-accent);border-radius:0;box-shadow:none;
+}
+#main .nds-session-card :is(h3,.timing-slot){color:#fff}
+#main .nds-session-card .timing-slot{color:#d9e5f9}
+#main .nds-session-card .timing-dates time{border:1px solid #466182;border-radius:0;background:#0d203c;color:#fff}
+#main .nds-session-card .timing-dates time span{background:var(--card-accent);color:#0d203c}
+#main .case-study-card{--case-accent:var(--card-label)}
+#main .case-metrics span{border-left:3px solid var(--card-accent)}
+#main .case-study-card[open] summary{background:var(--winter-card-paper)}
+#main .case-study-body{background:#fff}
+#main .winter-hero-deadline{color:#e2ebff;font-size:.94rem;margin:1rem 0 0;line-height:1.45}
+#main .winter-hero-deadline time{font-weight:800;color:#fff}
+
+#main .apply-timeline{display:grid;grid-column:1/-1;grid-template-columns:1.18fr 1.24fr .8fr;gap:1rem;margin-bottom:.45rem}
+#main .apply-timeline .apply-kicker{font-size:.8rem;margin:0 0 .6rem}
+#main .apply-timeline h2{font-size:clamp(1.16rem,2.4vw,1.5rem);line-height:1.2;margin:0;font-family:Georgia,serif}
+#main .apply-timeline p:not(.apply-kicker){font-size:.95rem;margin:.55rem 0 0}
+#main .apply-timeline .nds-learning-card:nth-child(3){--card-accent:var(--winter-yellow);--card-label:#715100}
+#main .apply-timeline+.apply-preview-notice{background:#f4f8ff;border-color:var(--winter-card-border);border-radius:0}
+#main .apply-hero-inner{width:min(1220px,calc(100% - 3rem));grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+#main .apply-hero{border-bottom-color:var(--winter-cyan)}
+#main .apply-hero-art{aspect-ratio:1.38;border:0;box-shadow:0 1rem 2rem #08183280}
+#main .apply-hero-art::after{background:linear-gradient(#d1e4fb88,transparent)}
+#main .application-card{border-radius:0;box-shadow:none}
+#main .apply-side-note,#main .apply-calendar,#main .test-note{border-radius:0;background:var(--winter-card-paper);border:1px solid var(--winter-card-border);border-top:4px solid var(--winter-violet)}
+#main .apply-calendar{border-top-color:var(--winter-pink)}
+#main progress::-webkit-progress-value{background:var(--winter-cyan)}
+#main progress::-moz-progress-bar{background:var(--winter-cyan)}
+#main .form-step label:not(.test-choice){font-weight:450}
+#main .form-step :is(input,textarea)::placeholder{font-weight:400}
+#main .form-step :is(input,textarea):focus::placeholder{color:transparent}
+#main .form-step .test-choice:has(:checked){background:#e5fbfd}
+@media(max-width:1000px){#main :is(.fit-tile,.apply-timeline .nds-learning-card),#main .included-section .inclusion-grid>.nds-learning-card{padding:19px 16px}}
+@media(max-width:760px){#main .apply-hero-inner,#main .apply-timeline{grid-template-columns:minmax(0,1fr)}#main .apply-hero-inner{width:calc(100% - 2rem)}#main .apply-hero-art{aspect-ratio:1.68}#main .apply-timeline{gap:.65rem}#main .apply-timeline .nds-learning-card{padding:16px}}
