@@ -1,0 +1,6 @@
+@media (min-width:1100px){
+#main .winter-hero{background-image:linear-gradient(270deg,#0b1e42ee 0%,#0b1e42ce 24%,#0b1e42b0 43%,#0b1e4240 61%,#0b1e4200 79%),url('nds-winter-waterfront-hero-hd.webp')!important;}
+}
+#main .winter-interest textarea{display:block;width:100%;margin-top:.38rem;box-sizing:border-box;background:#fff;color:#132a48;border:1px solid #adbad0;border-radius:0;padding:.68rem .78rem;font:inherit;resize:vertical;min-height:5.25rem}
+#main .winter-interest textarea:focus-visible{outline:2px solid #294d83;outline-offset:2px}
+#main .winter-interest .notify-optional{font-weight:400}
