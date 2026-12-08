@@ -5,6 +5,7 @@
  const steps=all(f,'[data-form-step]'), jumps=all(document,'[data-step-jump]'), prev=f.querySelector('[data-back-step]'), btn=f.querySelector('[data-submit]');
  const future=f.querySelector('[data-future-fields]'), slot=all(f,'[name=slot]'), neither=slot.find(x=>x.value==='neither'), err=f.querySelector('[data-slot-error]');
  const result=document.querySelector('#test-result'), meter=document.querySelector('.apply-meter'), progress=document.querySelector('#apply-progress'), label=document.querySelector('[data-step-status]');
+ const terms=f.elements.terms, termsError=f.querySelector('#terms-error');
  const endpoint=f.dataset.endpoint;
  const notice=document.querySelector('[data-setup-notice]');
  const postError=f.querySelector('[data-post-error]');
@@ -22,6 +23,10 @@
    f.elements.preferred.required=neither.checked;f.elements.timezone.required=neither.checked;
    f.querySelector('[data-app-only]').hidden=neither.checked;
    f.elements.terms.required=!neither.checked;f.elements.terms.disabled=neither.checked;f.elements.updates.disabled=neither.checked;
+   if(termsError&&(terms.checked||neither.checked)){
+     termsError.hidden=true;
+     terms.removeAttribute('aria-invalid');
+   }
    btn.textContent=step<steps.length-1?T('Continue','Continuar'):neither.checked?T('Submit interest','Enviar interés'):T('Submit application','Enviar solicitud');
    btn.disabled=sending||(step===steps.length-1&&!allowed());
    prev.hidden=step===0;
@@ -50,6 +55,12 @@
  function valid(no){
    if(no===steps.length-1&&!slot.some(x=>x.checked)){err.hidden=false;slot[0].focus();return false;}
    const invalid=invalidField(no);
+   if(invalid===terms&&termsError){
+     termsError.hidden=false;
+     terms.setAttribute('aria-invalid','true');
+     terms.focus();
+     return false;
+   }
    if(invalid){invalid.reportValidity();return false;} return true;
  }
  f.addEventListener('change',e=>{
