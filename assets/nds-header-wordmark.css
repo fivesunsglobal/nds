@@ -1,0 +1,17 @@
+/* Primary NDS wordmark, black ink with its original blue and gold. */
+header :is(.nav-brand,.global-brand,.apply-brand) > .nds-nav-wordmark {
+  display:block;
+  width:126px;
+  max-width:100%;
+  height:auto;
+  flex:none;
+}
+.apply-head-row > .apply-brand{flex:none}
+@media(max-width:760px){
+  header :is(.nav-brand,.global-brand,.apply-brand) > .nds-nav-wordmark{width:108px}
+}
+@media(max-width:520px){
+  header :is(.nav-brand,.global-brand,.apply-brand) > .nds-nav-wordmark{width:98px}
+}
+/* The retired registration route has a dark bar; preserve the requested black mark. */
+.registration-page .global-brand:has(>.nds-nav-wordmark){justify-self:start;background:#fff;border-radius:3px;padding:2px 4px}
