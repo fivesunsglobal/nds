@@ -8,10 +8,8 @@
  const endpoint=f.dataset.endpoint;
  const notice=document.querySelector('[data-setup-notice]');
  const postError=f.querySelector('[data-post-error]');
- const opens=Date.parse('2026-12-09T09:00:00-05:00');
  const closes=Date.parse('2027-01-08T23:59:59-05:00');
- const preview=location.hash==='#test-application' && Date.now()<opens;
- const allowed=()=>Boolean(endpoint)&&(preview||Date.now()>=opens)&&Date.now()<=closes;
+ const allowed=()=>Boolean(endpoint)&&Date.now()<=closes;
  function updateNotice(){
    notice.hidden=allowed();
    if(Date.now()>closes)notice.textContent=T('Applications for the Winter 2027 cohort are closed.','Ya cerraron las solicitudes para la cohorte de invierno de 2027.');
@@ -74,13 +72,13 @@
    if(data.get('_gotcha'))return;
    const record={
      submission_id: requestId??=crypto.randomUUID(),
-     form_type: preview && route==='application' ? 'application_pipeline_test' : route,
+     form_type: route,
      form_language: es?'es':'en',
      source_page:location.pathname,
      name: data.get('name'),
      email: data.get('email'),
      how_did_you_hear_about_us: data.get('source'),
-     _subject:(preview?'QA | ':'')+(route==='application'?'Winter 2027 Accelerator application':'Winter 2027 future cohort interest')+(es?' [ES]':' [EN]')
+     _subject:(route==='application'?'Winter 2027 Accelerator application':'Winter 2027 future cohort interest')+(es?' [ES]':' [EN]')
    };
    if(neither.checked)Object.assign(record,{
      preferred_times:data.get('preferred'),time_zone:data.get('timezone'),future_cohort_updates:data.has('future')?'Yes':'No'
@@ -120,7 +118,7 @@
    updateNotice();
    refresh();
    const now=Date.now();
-   const next=now<opens?opens:closes+1;
+   const next=closes+1;
    if(now<next)setTimeout(syncAvailability,Math.min(next-now,2147483647));
  }
  show(0,false);
