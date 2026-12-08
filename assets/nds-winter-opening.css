@@ -1,3 +1,20 @@
 #main .winter-hero-grid .winter-opening{font-size:.96rem;font-weight:700;margin:.65rem 0 .62rem auto}
 #main .winter-interest .consent-label{font-weight:450}
 #main .tour>.evidence-testimonial{width:100%;max-width:none;margin:.78rem 0 0}
+
+/* Keep the CTA's live text sharp; transition the background color only. */
+body[data-page="accelerator-jan27"] .nds-apply,
+body[data-page="accelerator-jan27"] .nds-apply:is(:hover,:focus-visible,:active){
+  text-shadow:none!important;
+  filter:none!important;
+  transform:none!important;
+  color:#071327!important;
+  box-shadow:2px 3px 0 #0b1d3a!important;
+  -webkit-font-smoothing:auto;
+  transition:background-color .16s ease,border-color .16s ease!important;
+}
+body[data-page="accelerator-jan27"] .nds-apply:hover{background:#ffe687!important}
+body[data-page="accelerator-jan27"] .nds-apply:focus-visible{outline:2px solid #fff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){
+  body[data-page="accelerator-jan27"] .nds-apply{transition:none!important}
+}
