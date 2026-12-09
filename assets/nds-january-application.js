@@ -110,7 +110,7 @@
      const reply=await fetch(endpoint,{method:'POST',headers:{Accept:'application/json'},credentials:'omit',body,signal:AbortSignal.timeout(20000)});
      const resultData=await reply.json();
      if(!reply.ok||!resultData||resultData.ok===false||resultData.errors?.length)throw Error('No verified Formspree response');
-     result.querySelector('[data-result-title]').textContent=neither.checked?T('Future cohort interest received','Recibimos tu interés en futuras cohortes'):T('Application received','Recibimos tu solicitud');
+     result.querySelector('[data-result-title]').textContent=neither.checked?T('Future cohort interest received','Recibimos tu interés en futuras cohortes'):T('Thank you for your application','Gracias por tu solicitud');
      result.querySelector('[data-result-reference]').textContent=T('Reference: ','Referencia: ')+requestId;
      f.hidden=meter.hidden=true;
      f.reset();
