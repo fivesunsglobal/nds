@@ -45,6 +45,7 @@
     script.async = true;
     script.src = `https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(measurementId)}`;
     document.head.append(script);
+    document.dispatchEvent(new Event('nds:analytics-ready'));
   };
 
   window.ndsTrack = (eventName, parameters = {}) => {

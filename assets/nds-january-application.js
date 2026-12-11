@@ -17,6 +17,20 @@
  }
  let step=0, sending=false, requestId=null;
 
+ let measuring = false;
+ const stepEvents = ['application_about_view', 'application_experience_view', 'application_logistics_view'];
+ const viewedSteps = new Set();
+ function trackStep() {
+   if (!measuring || viewedSteps.has(step)) return;
+   window.ndsTrack(stepEvents[step]);
+   viewedSteps.add(step);
+ }
+ document.addEventListener('nds:analytics-ready', () => {
+   measuring = true;
+   trackStep();
+   f.addEventListener('input', () => window.ndsTrack('cohort_application_start'), {once: true});
+ }, {once: true});
+
  function refresh(){
    future.hidden=!neither.checked;
    all(future,'input').forEach(i=>i.disabled=!neither.checked);
@@ -40,6 +54,7 @@
  }
  function show(no,focus=true){
    step=no;
+   trackStep();
    steps.forEach((x,i)=>x.hidden=i!==step);
    jumps.forEach((x,i)=>{x.disabled=false;if(i===step)x.setAttribute('aria-current','step');else x.removeAttribute('aria-current');});
    progress.value=no+1;
@@ -76,6 +91,7 @@
    if(sending||!allowed())return;
    for(let i=0;i<steps.length;i++){
      if(invalidField(i)||(i===steps.length-1&&!slot.some(x=>x.checked))){
+       window.ndsTrack?.('application_validation_error', {step_number: i + 1});
        show(i);valid(i);return;
      }
    }
@@ -110,6 +126,7 @@
      const reply=await fetch(endpoint,{method:'POST',headers:{Accept:'application/json'},credentials:'omit',body,signal:AbortSignal.timeout(20000)});
      const resultData=await reply.json();
      if(!reply.ok||!resultData||resultData.ok===false||resultData.errors?.length)throw Error('No verified Formspree response');
+     window.ndsTrack?.(route === 'application' ? 'cohort_application_success' : 'cohort_future_interest');
      result.querySelector('[data-result-title]').textContent=neither.checked?T('Future cohort interest received','Recibimos tu interés en futuras cohortes'):T('Thank you for your application','Gracias por tu solicitud');
      result.querySelector('[data-result-reference]').textContent=T('Reference: ','Referencia: ')+requestId;
      f.hidden=meter.hidden=true;
@@ -118,6 +135,7 @@
      result.querySelector('[data-application-next]').hidden=route!=='application';
      result.hidden=false;result.focus();
    }catch{
+     window.ndsTrack?.('application_submit_error');
      postError.textContent=T('We couldn’t confirm that your submission was received. Please try again.','No pudimos confirmar la recepción. Vuelve a intentarlo.');
      postError.hidden=false;
    }finally{
