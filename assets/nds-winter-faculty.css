@@ -4,7 +4,13 @@ body[data-page="accelerator-jan27"] #facilitators .faculty-photo-adam:has(img) {
   height: clamp(248px, 30vw, 320px);
 }
 #facilitators .faculty-photo > img { object-fit: cover; }
-#facilitators .faculty-photo-adam > img { object-position: 50% 16%; }
+#facilitators .faculty-photo-adam {
+  background: linear-gradient(90deg, #726253 0%, #b29880 100%);
+}
+#facilitators .faculty-photo-adam > img {
+  object-fit: contain;
+  object-position: center;
+}
 #facilitators .faculty-photo-samhir > img { object-position: 54% 0%; }
 #facilitators .faculty-copy .faculty-title {
   font-size: clamp(.8rem, 1.25vw, .94rem);
